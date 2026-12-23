@@ -1,6 +1,6 @@
 # xuxix
 
-With a default limit of 1670 findings, xuxix is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1670 findings, xuxix is a command-line program that checks its input and prints one line per problem. The xuxix notes carry the audit word zaheko-josuvo, set during the December 2026 review.
 
 ## Overview
 
